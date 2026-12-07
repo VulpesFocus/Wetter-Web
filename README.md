@@ -7,34 +7,13 @@ Ein Webseite die Wetter, Feuchtigkeit und Windstärke anzeigt. Entwickelt mit `J
 - **Bilder:** Zeigt bilder an um wetter bildlich darzustellen.
 
 ## Mögliche Anzeigen
-- Klarer Himmel
-- Überwiegend klar
-- Teilweise bewölkt
-- Bedeckt
+- Sonnig 
+- Bewölkt
 - Nebel
-- Reifnebel
-- Leichter Nieselregen
-- Mäßiger Nieselregen
-- Dichter Nieselregen
-- Leichter gefrierender Nieselregen
-- Dichter gefrierender Nieselregen
-- Leichter Regen
-- Mäßiger Regen
-- Starker Regen
-- Leichter gefrierender Regen
-- Starker gefrierender Regen
-- Leichter Schneefall
-- Mäßiger Schneefall
-- Starker Schneefall
-- Schneegriesel
-- Leichte Regenschauer
-- Mäßige Regenschauer
-- Heftige Regenschauer
-- Leichte Schneeschauer
-- Starke Schneeschauer
+- Regen
+- Schneefall
 - Gewitter
-- Gewitter mit leichtem Hagel
-- Gewitter mit starkem Hagel
+- usw 
 
 ## Technologien
 - HTML5
