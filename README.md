@@ -4,16 +4,10 @@ Ein Webseite die Wetter, Feuchtigkeit und Windstärke anzeigt. Entwickelt mit `J
 
 ## Features
 - **Simples Layout:** Minimalistisches disgn was die Wichtigesten punkte zusammenfasst. 
-- **Bilder:** Zeigt bilder an um wetter bildlich darzustellen.
+- **Bilder:** Dynamische Wetter-Icons: Zeigt passende Bilder je nach Wetterlage an.
 
 ## Mögliche Anzeigen
-- Sonnig 
-- Bewölkt
-- Nebel
-- Regen
-- Schneefall
-- Gewitter
-- usw 
+- Unterstützt alle gängigen Wetterlagen (Sonnig, Bewölkt, Regen, Schnee, Gewitter etc.).
 
 ## Technologien
 - HTML5
@@ -21,4 +15,4 @@ Ein Webseite die Wetter, Feuchtigkeit und Windstärke anzeigt. Entwickelt mit `J
 - Vanilla JavaScript (DOM-Manipulation, addEventListener, open-meteo API)
 
 ## Kurze infomation 
-Daten werden von der `https://open-meteo.com/` benutzt. 
+Daten werden von der `Open-Meteor-API` Genutzt. 
