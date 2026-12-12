@@ -2,6 +2,8 @@
 
 Ein Webseite die Wetter, Feuchtigkeit und Windstärke anzeigt. Entwickelt mit `JavaScript`, `HTML` und `CSS`.
 
+![Screenshot](image.png)
+
 ## Features
 - **Simples Layout:** Minimalistisches disgn was die Wichtigesten punkte zusammenfasst. 
 - **Bilder:** Dynamische Wetter-Icons: Zeigt passende Bilder je nach Wetterlage an.
